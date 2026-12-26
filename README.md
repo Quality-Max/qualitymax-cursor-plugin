@@ -14,7 +14,7 @@ Paste this into Cursor Agent with your execution ID:
 
 > Explain why Playwright execution EXECUTION_ID failed using QualityMax. Show me the failed step or assertion, the evidence for your diagnosis, and any available screenshot or trace links.
 
-The skill reads an existing execution and points out any gaps in the evidence. See the [QualityMax MCP quickstart](https://docs.qualitymax.io/quickstart-mcp/) and the [execution tool reference](https://docs.qualitymax.io/reference/mcp/execution/#get_execution) for details.
+The skill reads an existing execution and points out any gaps in the evidence. Follow the [saved run walkthrough](https://docs.qualitymax.io/execution/#inspect-a-saved-run-with-mcp) to request just the evidence you need. See the [QualityMax MCP quickstart](https://docs.qualitymax.io/quickstart-mcp/) and the [execution tool reference](https://docs.qualitymax.io/reference/mcp/execution/#get_execution) for details.
 
 ## Support and privacy
 
