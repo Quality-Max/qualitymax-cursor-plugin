@@ -6,7 +6,7 @@ Investigate failed Playwright runs recorded in QualityMax without leaving Cursor
 
 1. Follow Cursor's [local plugin setup](https://cursor.com/docs/plugins#test-plugins-locally). Copy this repository's plugin files into `~/.cursor/plugins/local/qualitymax` and reload Cursor.
 2. In Cursor's **Customize** view, find the plugin's QualityMax MCP server and connect it. Sign in to QualityMax when prompted.
-3. Copy an execution ID from a Playwright run you can access in QualityMax.
+3. Copy an execution ID from **Runs → Test results** in a [QualityMax Cloud](https://docs.qualitymax.io/qualitymax-cloud/) project you can access. If you need a first run, try the [checkout example](https://qualitymax.io/blog/qualitymax-cloud-playwright) on staging.
 
 ## Try it
 
