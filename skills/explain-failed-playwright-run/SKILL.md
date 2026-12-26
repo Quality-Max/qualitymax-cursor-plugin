@@ -10,3 +10,5 @@ description: Diagnose a failed Playwright run recorded in QualityMax. Use when a
 3. Report the failed test or step, the recorded error or assertion, and the evidence supporting the diagnosis. Label any likely cause as a hypothesis if the evidence is incomplete. Include screenshot or trace links only when the tool returns usable URLs. If only artifact references are available, report the types found and direct the user to the execution in QualityMax.
 
 Summarize relevant log evidence and omit credentials, session data, and unrelated output. Keep this workflow read-only. Leave test edits, reruns, and changes to CI for a separate request.
+
+For an example of a second read of the same execution ID and the difference between an observation and a hypothesis, see [Inspect a saved run with MCP](https://docs.qualitymax.io/execution/#inspect-a-saved-run-with-mcp).
